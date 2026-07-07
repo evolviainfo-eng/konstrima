@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Konstrima — Saulės elektrinės ir energijos kaupimas | Kretinga, visa Lietuva</title>
+<meta name="description" content="MB Konstrima projektuoja, montuoja ir prijungia saulės elektrines su energijos kaupimo baterijomis — namams, verslui ir pramonei visoje Lietuvoje. Nemokama konsultacija ir objekto įvertinimas." />
+<meta name="theme-color" content="#0E1113" />
+<link rel="canonical" href="https://konstrima.lt/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="lt_LT" />
+<meta property="og:site_name" content="MB Konstrima" />
+<meta property="og:title" content="Saulės energija, kurią gaminate patys — Konstrima" />
+<meta property="og:description" content="Saulės elektrinės ir energijos kaupimo sprendimai namams, verslui ir pramonei. Nuo projekto iki paleidimo — visoje Lietuvoje." />
+<meta property="og:image" content="https://konstrima.lt/assets/img/og.jpg" />
+<meta property="og:url" content="https://konstrima.lt/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Favicon (inline SVG mark) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2310E0A0'/%3E%3Cstop offset='1' stop-color='%231FC9EA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='9' fill='%230E1113'/%3E%3Cg fill='url(%23g)'%3E%3Cpolygon points='11,8 23,8 19,18 7,18'/%3E%3Cpolygon points='25,8 34,8 31,16 22,16'/%3E%3Cpolygon points='9,21 18,21 15,29 6,29'/%3E%3Cpolygon points='20,20 32,20 28,31 16,31'/%3E%3C/g%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@300,400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="assets/img/projects/proj-detail.jpg" fetchpriority="high" />
+<link rel="stylesheet" href="assets/css/style.css" />
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SolarEnergyContractor",
+  "name": "MB Konstrima",
+  "image": "https://konstrima.lt/assets/img/og.jpg",
+  "description": "Saulės elektrinių pardavimas, projektavimas, montavimas ir energijos kaupimo sprendimai namams, verslui ir pramonei.",
+  "email": "mbkonstrima@inbox.lt",
+  "telephone": "+37064718066",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Svajonių g. 2",
+    "addressLocality": "Kretinga",
+    "postalCode": "LT-97193",
+    "addressCountry": "LT"
+  },
+  "areaServed": "Lietuva",
+  "openingHours": "Mo-Fr 08:00-17:00",
+  "vatID": "LT100018120813"
+}
+</script>
+</head>
+<body>
+
+<!-- reusable SVG mark -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="konGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10E0A0" />
+      <stop offset="1" stop-color="#1FC9EA" />
+    </linearGradient>
+    <symbol id="konMark" viewBox="0 0 40 40">
+      <g fill="url(#konGrad)">
+        <polygon points="11,8 23,8 19,18 7,18" />
+        <polygon points="25,8 34,8 31,16 22,16" opacity="0.9" />
+        <polygon points="9,21 18,21 15,29 6,29" opacity="0.82" />
+        <polygon points="20,20 32,20 28,31 16,31" />
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#pagrindinis">Pereiti prie turinio</a>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#pagrindinis" aria-label="Konstrima — į pradžią">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#konMark" /></svg>
+      <span class="brand-word">KONSTRIMA</span>
+    </a>
+    <nav class="nav-links" aria-label="Pagrindinė navigacija">
+      <a href="#paslaugos">Paslaugos</a>
+      <a href="#kaip-veikia">Kaip veikia</a>
+      <a href="#projektai">Projektai</a>
+      <a href="#duk">DUK</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+37064718066">+370 647 18066</a>
+      <a class="btn btn-accent btn-sm" href="#kontaktai">Nemokama konsultacija</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Meniu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile" hidden>
+    <a href="#paslaugos">Paslaugos</a>
+    <a href="#kaip-veikia">Kaip veikia</a>
+    <a href="#projektai">Projektai</a>
+    <a href="#kodel">Kodėl mes</a>
+    <a href="#duk">DUK</a>
+    <a class="nav-mobile-phone" href="tel:+37064718066">+370 647 18066</a>
+    <a class="btn btn-accent" href="#kontaktai">Gauti pasiūlymą</a>
+  </div>
+</header>
+
+<main id="pagrindinis">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-media">
+    <img src="assets/img/projects/proj-detail.jpg" alt="Saulės elektrinė ant stogo saulėlydžio metu" width="1440" height="1080" />
+    <div class="hero-scrim"></div>
+    <div class="hero-glow"></div>
+  </div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow" data-reveal>
+      <span class="dot-live"></span> Saulės elektrinės · Energijos kaupimas
+    </p>
+    <h1 class="hero-title" data-reveal>
+      Energija, kurią<br /><em>gaminate patys.</em>
+    </h1>
+    <p class="hero-lead" data-reveal>
+      Projektuojame, sumontuojame ir prijungiame saulės elektrines su kaupimo
+      baterijomis — namams, verslui ir pramonei visoje Lietuvoje. Mažiau sąskaitų,
+      daugiau nepriklausomybės.
+    </p>
+    <div class="hero-actions" data-reveal>
+      <a class="btn btn-accent btn-lg" href="#kontaktai">Gauti nemokamą konsultaciją</a>
+      <a class="btn btn-ghost btn-lg" href="#kaip-veikia">Kaip tai veikia <span aria-hidden="true">→</span></a>
+    </div>
+    <p class="hero-assure" data-reveal>
+      Nemokamas objekto įvertinimas · atsakome per 1 darbo dieną · dirbame visoje Lietuvoje
+    </p>
+  </div>
+  <div class="hero-foot">
+    <span class="hero-loc">Kretinga · visa Lietuva</span>
+    <a class="hero-scroll" href="#pozicija" aria-label="Slinkti žemyn"><span></span></a>
+    <span class="hero-hours">I–V · 08:00–17:00</span>
+  </div>
+</section>
+
+<!-- ===================== POSITIONING ===================== -->
+<section class="pos" id="pozicija">
+  <div class="wrap pos-grid">
+    <p class="eyebrow" data-reveal>Apie Konstrimą</p>
+    <h2 class="pos-head" data-reveal>
+      Nauja įmonė. <span class="muted">Nenauji saulės elektrinių srityje.</span>
+    </h2>
+    <div class="pos-body" data-reveal>
+      <p>
+        MB Konstrima subūrė komandą, jau turinčią patirties projektuojant ir
+        montuojant saulės elektrines. Dirbame skaidriai ir vienoje vietoje —
+        nuo pirmos konsultacijos iki prijungimo prie tinklo.
+      </p>
+      <p>
+        Specializuojamės ne tik gamyboje, bet ir <strong>energijos kaupime</strong>:
+        pagaminta saulės energija dirba ir vakare, ir naktį, ir dingus elektrai.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="serv" id="paslaugos">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">Ką darome</p>
+      <h2 class="sec-title">Pilnas kelias iki saulės elektrinės — vienoje vietoje</h2>
+    </header>
+
+    <div class="serv-grid">
+      <article class="serv-card serv-lead" data-reveal>
+        <div class="serv-ico" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 3v5M16 24v5M3 16h5M24 16h5M6.5 6.5l3.5 3.5M22 22l3.5 3.5M25.5 6.5 22 10M10 22l-3.5 3.5" stroke-linecap="round"/><circle cx="16" cy="16" r="6"/></svg>
+        </div>
+        <h3>Saulės elektrinės</h3>
+        <p>
+          Parenkame optimalią galią ir įrangą pagal jūsų suvartojimą, stogą ar
+          sklypą. Dirbame su patikrintais moduliais — <em>Trina</em>, <em>Blue Sun</em>
+          ir kt.
+        </p>
+        <span class="serv-tag">Pardavimas · projektavimas</span>
+      </article>
+
+      <article class="serv-card" data-reveal>
+        <div class="serv-ico" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M4 27h24M7 27V15l9-8 9 8v12M12 27v-7h8v7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Montavimas ir prijungimas</h3>
+        <p>
+          Sumontuojame elektrinę ant stogo arba ant žemės, prijungiame prie tinklo
+          ir paruošiame reikiamus dokumentus.
+        </p>
+        <span class="serv-tag">Ant stogo · ant žemės</span>
+      </article>
+
+      <article class="serv-card" data-reveal>
+        <div class="serv-ico" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect x="9" y="5" width="14" height="22" rx="2"/><path d="M13 3h6M16 11v7M13 14.5h6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Energijos kaupimas</h3>
+        <p>
+          Baterijų sprendimai, kad saulės energiją naudotumėte vakare ir turėtumėte
+          atsarginį šaltinį dingus tinklui — namams, verslui, pramonei.
+        </p>
+        <span class="serv-tag">Baterijos · hibridiniai inverteriai</span>
+      </article>
+
+      <article class="serv-card" data-reveal>
+        <div class="serv-ico" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M4 28h24M6 28V13l7-4 7 4M20 28V9M20 13h6v15M9 20h4M9 24h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Statybos ir griovimo darbai</h3>
+        <p>
+          Papildomai atliekame statybos bei griovimo darbus — patikima ranka
+          objekte nuo paruošimo iki pabaigos.
+        </p>
+        <span class="serv-tag">Papildoma veikla</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SIGNATURE: ENERGY FLOW ===================== -->
+<section class="flow" id="kaip-veikia">
+  <div class="flow-track">
+    <div class="flow-stage">
+      <header class="flow-head">
+        <p class="eyebrow">Kaip veikia jūsų elektrinė</p>
+        <h2 class="sec-title">Nuo saulės iki jūsų rozetės</h2>
+        <p class="flow-sub">Slinkite — energija keliauja per sistemą.</p>
+      </header>
+
+      <div class="flow-diagram" id="flowDiagram">
+        <div class="flow-line">
+          <div class="flow-fill" id="flowFill"></div>
+          <span class="flow-spark" id="flowSpark"></span>
+        </div>
+
+        <ol class="flow-nodes">
+          <li class="flow-node" data-step="0">
+            <div class="flow-dot" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="6"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.5 6.5l2.8 2.8M22.7 22.7l2.8 2.8M25.5 6.5l-2.8 2.8M9.3 22.7l-2.8 2.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Saulė</h3>
+            <p>Šviesa krenta ant modulių — net ir per debesuotą Lietuvos dieną.</p>
+          </li>
+          <li class="flow-node" data-step="1">
+            <div class="flow-dot" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="15" rx="1"/><path d="M4 11h24M4 16h24M12 6v15M20 6v15M13 25h6M16 21v4"/></svg>
+            </div>
+            <h3>Saulės moduliai</h3>
+            <p>Fotovoltiniai moduliai paverčia šviesą nuolatine elektros srove.</p>
+          </li>
+          <li class="flow-node" data-step="2">
+            <div class="flow-dot" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><rect x="6" y="7" width="20" height="18" rx="2"/><path d="M12 12l-3 4h5l-3 4M20 12v8M17 16h6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Inverteris</h3>
+            <p>Nuolatinę srovę paverčia kintamąja — tokia, kokia naudojama namuose.</p>
+          </li>
+          <li class="flow-node" data-step="3">
+            <div class="flow-dot" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><rect x="8" y="5" width="16" height="24" rx="2"/><path d="M13 3h6M16 12v8M12 16h8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Kaupimo baterija</h3>
+            <p>Dienos perteklius kaupiamas ir atiduodamas vakare, naktį ar dingus tinklui.</p>
+          </li>
+          <li class="flow-node" data-step="4">
+            <div class="flow-dot" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M4 15 16 5l12 10M7 13v13h18V13M13 26v-7h6v7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Namai ir verslas</h3>
+            <p>Naudojate savo energiją, o perteklių atiduodate į tinklą.</p>
+          </li>
+        </ol>
+      </div>
+
+      <a class="flow-link" href="#kontaktai">Suprojektuokime jūsų sistemą <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="proc" id="procesas">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">Kaip dirbame</p>
+      <h2 class="sec-title">Keturi žingsniai iki paleidimo</h2>
+    </header>
+    <ol class="proc-list">
+      <li class="proc-item" data-reveal>
+        <span class="proc-num">01</span>
+        <div>
+          <h3>Konsultacija ir įvertinimas</h3>
+          <p>Aptariame poreikį, apžiūrime objektą ir įvertiname suvartojimą. Nemokamai.</p>
+        </div>
+      </li>
+      <li class="proc-item" data-reveal>
+        <span class="proc-num">02</span>
+        <div>
+          <h3>Projektas ir pasiūlymas</h3>
+          <p>Parenkame galią, įrangą bei kaupimo sprendimą ir pateikiame aiškų pasiūlymą.</p>
+        </div>
+      </li>
+      <li class="proc-item" data-reveal>
+        <span class="proc-num">03</span>
+        <div>
+          <h3>Montavimas</h3>
+          <p>Sumontuojame elektrinę ant stogo ar ant žemės ir prijungiame prie tinklo.</p>
+        </div>
+      </li>
+      <li class="proc-item" data-reveal>
+        <span class="proc-num">04</span>
+        <div>
+          <h3>Paleidimas ir priežiūra</h3>
+          <p>Paleidžiame sistemą, paaiškiname, kaip ją stebėti, ir liekame pasiekiami.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="proj" id="projektai">
+  <div class="wrap">
+    <header class="sec-head sec-head-row" data-reveal>
+      <div>
+        <p class="eyebrow">Įgyvendinti projektai</p>
+        <h2 class="sec-title">Realios elektrinės visoje Lietuvoje</h2>
+      </div>
+      <p class="proj-note">Nuo 5 kW namams iki 145 kW verslui — ant stogo ir ant žemės.</p>
+    </header>
+
+    <div class="proj-grid" id="projGrid">
+      <article class="proj-card proj-xl" data-reveal>
+        <img src="assets/img/projects/proj-145kw-fabrikas.jpg" alt="145 kW saulės elektrinė ant gamyklos stogo" loading="lazy" width="1440" height="1080" />
+        <div class="proj-meta">
+          <span class="proj-kw">145 kW</span>
+          <span class="proj-cap">Šokolado fabrikas · plėtra ant stogo · verslas</span>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal>
+        <img src="assets/img/projects/proj-32kw-verslas.jpg" alt="32 kW saulės elektrinė ant įmonės stogo" loading="lazy" width="1440" height="1080" />
+        <div class="proj-meta">
+          <span class="proj-kw">32 kW</span>
+          <span class="proj-cap">Įmonės stogas · verslas</span>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal>
+        <img src="assets/img/projects/proj-117kw-kaupiklis.jpg" alt="11,7 kW saulės elektrinė su 15 kW kaupikliu" loading="lazy" width="1440" height="1800" />
+        <div class="proj-meta">
+          <span class="proj-kw">11,7 kW <span class="proj-plus">+ 15 kW kaupiklis</span></span>
+          <span class="proj-cap">Privatus namas · su energijos kaupimu</span>
+        </div>
+      </article>
+
+      <article class="proj-card proj-wide" data-reveal>
+        <img src="assets/img/projects/hero-ground-567.jpg" alt="56,7 kW saulės elektrinė, 126 modulių" loading="lazy" width="1440" height="1080" />
+        <div class="proj-meta">
+          <span class="proj-kw">56,7 kW</span>
+          <span class="proj-cap">126 × 450 W moduliai · didelio našumo sistema</span>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal>
+        <img src="assets/img/projects/proj-144kw-antzemine.jpg" alt="14,4 kW antžeminė saulės elektrinė su Solis inverteriu" loading="lazy" width="1440" height="1080" />
+        <div class="proj-meta">
+          <span class="proj-kw">14,4 kW</span>
+          <span class="proj-cap">Antžeminė · 15 kW hibridinis inverteris „Solis“</span>
+        </div>
+      </article>
+
+      <article class="proj-card" data-reveal>
+        <img src="assets/img/projects/proj-5kw-12kwh.jpg" alt="5 kW saulės elektrinė su 12 kWh kaupikliu" loading="lazy" width="1440" height="1439" />
+        <div class="proj-meta">
+          <span class="proj-kw">5 kW <span class="proj-plus">+ 12 kWh kaupiklis</span></span>
+          <span class="proj-cap">Namas · maksimali nepriklausomybė</span>
+        </div>
+      </article>
+
+      <article class="proj-card proj-hide" data-reveal>
+        <img src="assets/img/projects/proj-1275kw-bluesun.jpg" alt="12,75 kW Blue Sun saulės elektrinė" loading="lazy" width="1152" height="648" />
+        <div class="proj-meta">
+          <span class="proj-kw">12,75 kW</span>
+          <span class="proj-cap">Blue Sun 30 × 425 W · 15 kW inverteris · namas</span>
+        </div>
+      </article>
+
+      <article class="proj-card proj-hide" data-reveal>
+        <img src="assets/img/projects/proj-144kw-kavine.jpg" alt="14,4 kW saulės elektrinės plėtra ant kavinės stogo" loading="lazy" width="1152" height="1536" />
+        <div class="proj-meta">
+          <span class="proj-kw">14,4 kW</span>
+          <span class="proj-cap">Kavinė · elektrinės plėtra · verslas</span>
+        </div>
+      </article>
+
+      <article class="proj-card proj-hide" data-reveal>
+        <img src="assets/img/projects/proj-108kw-kaunas.jpg" alt="10,8 kW saulės elektrinės papildymas Kauno rajone" loading="lazy" width="1440" height="1440" />
+        <div class="proj-meta">
+          <span class="proj-kw">10,8 kW</span>
+          <span class="proj-cap">Kauno r. · elektrinės papildymas</span>
+        </div>
+      </article>
+    </div>
+
+    <button class="proj-more" id="projMore">Rodyti daugiau projektų</button>
+  </div>
+</section>
+
+<!-- ===================== WHY ===================== -->
+<section class="why" id="kodel">
+  <div class="wrap why-grid">
+    <div class="why-left" data-reveal>
+      <p class="eyebrow">Kodėl Konstrima</p>
+      <h2 class="sec-title">Vienas rangovas visam keliui</h2>
+      <figure class="why-quote">
+        <blockquote>„11,7 kW saulės elektrine su 15 kW kaupikliu džiaugiasi klientas — sutvarkėme viską, ką reikia.“</blockquote>
+        <figcaption>— iš įgyvendinto projekto</figcaption>
+      </figure>
+      <div class="why-media">
+        <img src="assets/img/projects/proj-sezonas.jpg" alt="Konstrima komanda objekte žiemą" loading="lazy" width="900" height="506" />
+      </div>
+    </div>
+
+    <ol class="why-list">
+      <li class="why-item" data-reveal>
+        <span class="why-num">01</span>
+        <h3>Patyrusi komanda</h3>
+        <p>Naujas vardas, bet komanda jau įrengusi ne vieną saulės elektrinę visoje Lietuvoje.</p>
+      </li>
+      <li class="why-item" data-reveal>
+        <span class="why-num">02</span>
+        <h3>Viskas vienoje vietoje</h3>
+        <p>Nuo konsultacijos ir projekto iki montavimo bei prijungimo — nereikia ieškoti kelių rangovų.</p>
+      </li>
+      <li class="why-item" data-reveal>
+        <span class="why-num">03</span>
+        <h3>Kaupimas, ne tik gamyba</h3>
+        <p>Įrengiame baterijų sprendimus, kad energija dirbtų ir vakare bei dingus tinklui.</p>
+      </li>
+      <li class="why-item" data-reveal>
+        <span class="why-num">04</span>
+        <h3>Patikrinta įranga</h3>
+        <p>Dirbame su pripažintais gamintojais — Trina, Blue Sun, Solis ir kitais.</p>
+      </li>
+      <li class="why-cta" data-reveal>
+        <a class="btn btn-accent btn-lg" href="#kontaktai">Gauti pasiūlymą savo objektui</a>
+        <span class="why-assure">Nemokamas įvertinimas · atsakome per 1 darbo dieną</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq" id="duk">
+  <div class="wrap faq-grid">
+    <header class="faq-head" data-reveal>
+      <p class="eyebrow">Dažni klausimai</p>
+      <h2 class="sec-title">Kas dažniausiai rūpi</h2>
+      <p class="faq-help">Neradote atsakymo? <a href="#kontaktai">Parašykite mums</a> — atsakysime konkrečiai jūsų atvejui.</p>
+    </header>
+
+    <div class="faq-list" data-reveal>
+      <details class="faq-item">
+        <summary>Kiek kainuoja saulės elektrinė?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Kaina priklauso nuo galios, pasirinktos įrangos ir montavimo tipo (ant stogo ar ant žemės, su kaupimu ar be). Po nemokamo objekto įvertinimo pateikiame konkretų, aiškų pasiūlymą — be paslėptų mokesčių.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Per kiek laiko atsiperka elektrinė?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Atsipirkimas priklauso nuo jūsų suvartojimo, pasirinktos galios ir elektros kainų. Įvertinę jūsų atvejį pateiksime realų skaičiavimą, o ne bendrą pažadą.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Kokios galios elektrinės man reikia?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Galia parenkama pagal metinį elektros suvartojimą (kWh) ir turimą stogo arba sklypo plotą. Padedame parinkti optimalų dydį, kad negamintumėte nei per mažai, nei brangiai per daug.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Ar padedate su parama ir dokumentais?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Taip. Konsultuojame dėl aktualių finansavimo bei paramos galimybių ir sutvarkome reikiamus prijungimo prie tinklo dokumentus.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Kas yra energijos kaupimas ir ar man jo reikia?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Kaupimo baterija saugo dienos perteklių, kad naudotumėte jį vakare, naktį ar dingus elektrai. Tai didina nepriklausomybę nuo tinklo. Ar apsimoka jūsų atveju — patariame konsultacijos metu.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Ar suteikiate garantiją?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Įrangai galioja gamintojų garantijos, o montavimo darbams — mūsų garantija. Konkrečias sąlygas aptariame pasiūlyme.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Ar dirbate visoje Lietuvoje?<span class="faq-plus" aria-hidden="true"></span></summary>
+        <div class="faq-body"><p>Taip. Bazė yra Kretingoje, bet elektrines montuojame visoje Lietuvoje — nuo Klaipėdos iki Kauno rajono ir toliau.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact" id="kontaktai">
+  <div class="wrap contact-grid">
+    <div class="contact-left" data-reveal>
+      <p class="eyebrow">Susisiekime</p>
+      <h2 class="contact-title">Gaukite nemokamą konsultaciją</h2>
+      <p class="contact-lead">
+        Palikite kontaktus — susisieksime, įvertinsime jūsų objektą ir pateiksime
+        pasiūlymą be įsipareigojimų.
+      </p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="c-label">Telefonas</span>
+          <a href="tel:+37064718066">+370 647 18066</a>
+          <a href="tel:+37067655360">+370 676 55360</a>
+        </li>
+        <li>
+          <span class="c-label">El. paštas</span>
+          <a href="mailto:mbkonstrima@inbox.lt">mbkonstrima@inbox.lt</a>
+        </li>
+        <li>
+          <span class="c-label">Adresas</span>
+          <span>Svajonių g. 2, LT-97193 Kretinga</span>
+        </li>
+        <li>
+          <span class="c-label">Darbo laikas</span>
+          <span>I–V · 08:00–17:00</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="leadForm" data-endpoint="" novalidate data-reveal>
+      <div class="field">
+        <label for="f-name">Vardas</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Jūsų vardas" />
+      </div>
+      <div class="field">
+        <label for="f-phone">Telefonas</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+370 6XX XXXXX" />
+      </div>
+      <div class="field">
+        <label for="f-msg">Žinutė <span class="opt">(neprivaloma)</span></label>
+        <textarea id="f-msg" name="message" rows="3" placeholder="Namas ar verslas? Apytikslis suvartojimas, stogas ar žemė, ar domina kaupimas…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-accent btn-lg btn-block" id="leadSubmit">Gauti pasiūlymą</button>
+      <p class="form-fine">Atsakome per 1 darbo dieną. Jūsų duomenis naudojame tik jūsų užklausai.</p>
+      <div class="form-done" id="formDone" hidden>
+        <strong>Ačiū! Užklausa paruošta.</strong>
+        <span id="formDoneMsg">Susisieksime artimiausiu metu.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#pagrindinis" aria-label="Konstrima">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#konMark" /></svg>
+        <span class="brand-word">KONSTRIMA</span>
+      </a>
+      <p>Saulės elektrinės ir energijos kaupimo sprendimai namams, verslui ir pramonei.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Poraštė">
+      <a href="#paslaugos">Paslaugos</a>
+      <a href="#kaip-veikia">Kaip veikia</a>
+      <a href="#projektai">Projektai</a>
+      <a href="#duk">DUK</a>
+      <a href="#kontaktai">Kontaktai</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="tel:+37064718066">+370 647 18066</a>
+      <a href="mailto:mbkonstrima@inbox.lt">mbkonstrima@inbox.lt</a>
+      <span>Svajonių g. 2, Kretinga</span>
+    </div>
+  </div>
+  <div class="wrap footer-bar">
+    <span>© <span id="year">2026</span> MB Konstrima · Įm. kodas 306774735</span>
+    <span>Kretinga · dirbame visoje Lietuvoje</span>
+  </div>
+</footer>
+
+<!-- Sticky mobile action bar -->
+<div class="callbar" id="callbar" aria-hidden="true">
+  <a class="callbar-btn callbar-call" href="tel:+37064718066">Skambinti</a>
+  <a class="callbar-btn callbar-quote" href="#kontaktai">Gauti pasiūlymą</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

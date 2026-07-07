@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tooling / harness
+.claude/
+fs-server.js
+
+# Scratch
+assets/img/projects/urls.txt
+assets/img/_contact.jpg
+*.log
